@@ -3,6 +3,7 @@
 - Visual Studio Code (https://code.visualstudio.com/)
 - NodeJs (https://nodejs.org)
 - TypeScript (npm install -g typescript)
+- Angular CLI (npm install -g @angular/cli)
 - CS2ANGULAR Visual Studio Extension (https://github.com/chempkovsky/CS2ANGULAR)
 - It is highly recommended to install in your network or virtual environment the following software:
     - MSSQL 2019 Developer Edition (Free Server)
