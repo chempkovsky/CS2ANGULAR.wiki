@@ -1,5 +1,5 @@
 ## CS2ANGULAR is a free and open source Rapid Application Development tool.
-- It's a tool for modeling and generating Web SPA applications that are created with ReactJs Material UI or ReactJs Fluent UI or any other ReactJs UI library.
+- It's a tool for modeling and generating Web SPA applications that are created with ANGULAR MATERIAL AND ANGULAR MATERIAL DESIGN ICONS or NG BOOTSTRAP AND MATERIAL DESIGN ICONS or NG BOOTSTRAP and AWESOME ICONS or any other ANGULAR UI library.
 - With CS2ANGULAR, a developer can create an **Enterprise** SPA web application.
 
 What does an **enterprise application** mean?
@@ -15,7 +15,7 @@ What does an **enterprise application** mean?
   - Second (**technical aspect**), **a huge number of components** require a fast loading mechanism on the client side
     - You will never create enterprise applications without fast loading mechanism
 ***  
-  - Lazy loading of ReactJs **solves** the **technical aspect** of building enterprise applications
+  - Lazy loading of ANGULAR **solves** the **technical aspect** of building enterprise applications
   - With CS2ANGULAR, the generated code **solves** the **business aspects** of building enterprise applications described below:
     - For any data structure the developer can model and generate editing forms with master-detail relationships at the user-controls level with a following rules:
       - any user-control of the detailed-entity is disabled until the user control of the master-entity is defined :
@@ -25,7 +25,7 @@ What does an **enterprise application** mean?
      - developer can model and generate the pairs of tabular data forms with master-detail relationships where:
        - Selecting row in the master table fires event to apply filter in the detail-table
        - Function to Add(Update/Delete) to the details table is also available. User controls associated with the master-entity are disabled and filled with the correct data even for the “Add item” form.
-     - developer can model and generate reactjs routing navigation chains of any length:
+     - developer can model and generate ANGULAR routing navigation chains of any length:
        - Navigation is carried out from the row of the master table. It fires event to apply filter in the detail-table.
        - Function to Add(Update/Delete) to any table in the navigation chain is available. And again, the user controls associated with the master-entity are disabled and filled with the correct data even for the “Add item” form
 
@@ -62,7 +62,7 @@ What does an **enterprise application** mean?
 - Selecting row in the master table fires event to apply filter in the detail-table
 - Function to Add(Update/Delete) to the details table is also avalable. User controls associated with the master-entity are disabled and filled with the correct data even for the “Add item” form.
 
-#### With CS2ANGULAR, a developer can model and generate reactjs routing navigation chains of any length:
+#### With CS2ANGULAR, a developer can model and generate ANGULAR routing navigation chains of any length:
 - Navigation is carried out from the row of the master table. It fires event to apply filter in the detail-table.
 - Function to Add(Update/Delete) to any table in the navigation chain is available. And again, the user controls associated with the master-entity are disabled and filled with the correct data even for the “Add item” form
 
