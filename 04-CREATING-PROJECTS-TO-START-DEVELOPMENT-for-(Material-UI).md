@@ -172,3 +172,7 @@ This presentation explains how to create projects **for the client and server si
 ```java
    C:\Development\AngularDemo\AngularMatDemo
 ```
+
+## The projects of Visual Studio Solution.
+
+![DB structure](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki04s01.png)
