@@ -8,7 +8,13 @@ This presentation explains how to create projects **for the client and server si
 
      `C:\Development\AngularDemo`
 
-### Client side: Create a Angular project named "AngularMatDemo" to use the Material UI library.
+### Client side: Create a Angular project named "AngularMatDemo" to use the Material UI library and Material design icons.
+- For more information, please visit ANGULAR MATERIAL and MATERIAL DESIGN ICONS sites
+
+https://material.angular.io/
+
+https://material.io/resources/icons/?style=baseline
+
 - Step #1
   - Run Windows command prompt cmd.exe
 - Step #2
@@ -45,6 +51,102 @@ This presentation explains how to create projects **for the client and server si
    npm i -s @angular/flex-layout@9.0.0-beta.31 @angular/cdk
 ```
 
+### Client side: Create a Angular project named "AngularNgbDemo" to use NG BOOTSTRAP UI library and Material design icons.
+- For more information, please visit NG BOOTSTRAP and MATERIAL DESIGN ICONS sites
+
+https://ng-bootstrap.github.io/
+
+https://material.io/resources/icons/?style=baseline
+
+- Step #1
+  - Run Windows command prompt cmd.exe
+- Step #2
+  - enter command:
+```java
+      cd c:\Development\AngularDemo
+```
+- Step #3
+  - To create the project enter the command:
+```java
+      ng new AngularNgbDemo
+```
+    - Select Angular routing = yes
+    - Select Stylesheet format = css
+- Step #4
+  - enter command
+```java
+         cd AngularNgbDemo
+```
+- Step #5
+  - enter command
+```java
+   npm install material-design-icons
+```
+- in the file styles.css add the following line: 
+```java
+   @import '~material-design-icons/iconfont/material-icons.css'; 
+```
+
+- Step #6
+-   enter command
+```java
+   npm i -s @angular/flex-layout@9.0.0-beta.31 @angular/cdk
+```
+
+### Step #7
+-   enter command
+```java
+   ng add @ng-bootstrap/ng-bootstrap
+```
+
+### Client side: Create a Angular project named "AngularNgbAwesomeDemo" to use NG BOOTSTRAP UI library and Awesome icons.
+-For more information, please visit NG BOOTSTRAP and AWESOME ICONS sites
+https://ng-bootstrap.github.io/
+
+https://www.npmjs.com/package/@fortawesome/angular-fontawesome
+
+- Step #1
+  - Run Windows command prompt cmd.exe
+- Step #2
+  - enter command:
+```java
+      cd c:\Development\AngularDemo
+```
+- Step #3
+  - To create the project enter the command:
+```java
+      ng new AngularNgbAwesomeDemo
+```
+    - Select Angular routing = yes
+    - Select Stylesheet format = css
+- Step #4
+  - enter command
+```java
+         cd AngularNgbAwesomeDemo
+```
+- Step #5
+  - enter command
+```java
+   ng add @fortawesome/angular-fontawesome@0.6.1
+```
+- choose:
+  - free regular icons (far for fontawesome-free-regular)
+  - free solid icons (fas for fontawesome-free-solid)
+  - free brands icons (fab for fontawesome-free-brands)
+
+- Step #6
+-   enter command
+```java
+   npm i -s @angular/flex-layout@9.0.0-beta.31 @angular/cdk
+```
+
+### Step #7
+-   enter command
+```java
+   ng add @ng-bootstrap/ng-bootstrap
+```
+
+
 ## Creating C# projects for the Server side.
 - CS2ANGULAR is solution level tool. So, let's create four projects, one for each type of object (**Only for cross-project demonstration**):
   - Dm01Entity for Entities Framework Entity classes
@@ -56,6 +158,8 @@ This presentation explains how to create projects **for the client and server si
   - Click File/New/Project menu item
   - In the dialog select “**Blank Solution**” and click “next”
   - Enter “AngularMatDemoSolution” for the Solution name
+    - or "AngularNgbDemoSolution"
+    - or "AngularNgbAwesomeDemoSolution"
   - Select “C:\Development\AngularDemo” for the location
   - Click “Create”
 #### Creating "ServerProjects" Solution folder.
