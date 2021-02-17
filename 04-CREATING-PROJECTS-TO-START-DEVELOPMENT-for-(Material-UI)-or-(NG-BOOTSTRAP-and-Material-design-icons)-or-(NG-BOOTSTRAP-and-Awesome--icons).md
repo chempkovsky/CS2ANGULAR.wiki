@@ -125,10 +125,19 @@ https://www.npmjs.com/package/@fortawesome/angular-fontawesome
          cd AngularNgbAwesomeDemo
 ```
 - Step #5
-  - enter command
+  - enter command for angular 9.x
 ```java
    ng add @fortawesome/angular-fontawesome@0.6.1
 ```
+- or enter command for angular 10.x
+```java
+   ng add @fortawesome/angular-fontawesome@0.7
+```
+- or enter command for angular 11.x
+```java
+   ng add @fortawesome/angular-fontawesome@0.8
+```
+
 - choose:
   - free regular icons (far for fontawesome-free-regular)
   - free solid icons (fas for fontawesome-free-solid)
