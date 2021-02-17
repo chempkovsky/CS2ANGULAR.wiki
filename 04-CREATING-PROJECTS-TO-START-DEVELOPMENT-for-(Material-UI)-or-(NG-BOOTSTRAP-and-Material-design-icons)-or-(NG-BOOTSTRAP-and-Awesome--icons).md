@@ -93,7 +93,7 @@ https://material.io/resources/icons/?style=baseline
    npm i -s @angular/flex-layout@9.0.0-beta.31 @angular/cdk
 ```
 
-### Step #7
+- Step #7
 -   enter command
 ```java
    ng add @ng-bootstrap/ng-bootstrap
@@ -149,7 +149,7 @@ https://www.npmjs.com/package/@fortawesome/angular-fontawesome
    npm i -s @angular/flex-layout@9.0.0-beta.31 @angular/cdk
 ```
 
-### Step #7
+- Step #7
 -   enter command
 ```java
    ng add @ng-bootstrap/ng-bootstrap
