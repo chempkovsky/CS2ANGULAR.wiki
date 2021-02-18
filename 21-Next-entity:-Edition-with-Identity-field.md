@@ -37,4 +37,4 @@ we have two new attributes
 - [key] attribute
 - [DatabaseGenerated(DatabaseGeneratedOption.Identity)] attribute
 
-**It's highly recommended not to use [key] attribute**. Use Fluent Api instead. CS2REACT wizards trust FluentApi more than [key] attribute.
+**It's highly recommended not to use [key] attribute**. Use Fluent Api instead. CS2ANGULAR wizards trust FluentApi more than [key] attribute.
