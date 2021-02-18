@@ -9,7 +9,7 @@ we can start with any entity from the list: **Edition, Genre, Country and Langua
 Let's continue with Edition
 
 - Step #1:
-  - Run Visual Studio and Open “DmLit” solution
+  - Run Visual Studio and Open ““AngularMatDemoSolution” (or "AngularNgbDemoSolution" or "AngularNgbAwesomeDemoSolution")” solution
     - Right Click “Literature” of the **“Dm01Entity”**-project
     - Select **“Add/Class”** menu item
     - In the dialog enter the name for the class
