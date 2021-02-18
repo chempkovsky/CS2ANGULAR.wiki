@@ -59,7 +59,7 @@
     - click Next
 
 - On the seventh page click “Save”. 
-    - Open “C:\Development\Demo\ReactDmLit” which is a root of the solution. 
+    - Open “C:\Development\AngularDemo\AngularMatDemoSolution” (or "C:\Development\AngularDemo\AngularNgbDemoSolution" or "C:\Development\AngularDemo\AngularNgbAwesomeDemoSolution") which is a root of the solution. 
 
 ![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/img0610.png)
     
