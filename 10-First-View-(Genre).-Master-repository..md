@@ -1,6 +1,6 @@
 - View (or ModelView) is the structure that the Web Api service sends to and receives from the client. For each entity, the developer must create at least one view.
 - To Add a View to the project
-    - Run Visual Studio and Open “AngularMatDemoSolution” solution
+    - Run Visual Studio and Open “AngularMatDemoSolution” (or "AngularNgbDemoSolution" or "AngularNgbAwesomeDemoSolution") solution
     - Right Click “Literature” of the “Dm03Views”-project and select “ModelView Wizard” menu item to open the Wizard dialog
 
 - Note:
