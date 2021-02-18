@@ -3,13 +3,13 @@
 - and the set of View’s properties that 
   - will be used for sorting.
 - To Generate Web Api service
-    - Run Visual Studio and Open “DmLit” solution
+    - Run Visual Studio and Open “AngularMatDemoSolution” (or "AngularNgbDemoSolution" or "AngularNgbAwesomeDemoSolution") solution
     - Right Click “Controllers”-folder of the “Dm04WebApp”-project and select “WebApiServices Wizard” menu item to open the Wizard dialog
 
 - Note:
     - On the first page of the dialog the destination folder is shown. The destination folder is the folder in which the generated file will be saved.
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0703.png)
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/img0703.png)
 
     - Click “Next”-button
 
@@ -17,7 +17,7 @@
     - Dm02Context (project)
     - LitDbContext (context)
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0704.png)
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/img0704.png)
 
     - Click “Next”-button
 
@@ -25,19 +25,19 @@
     - Select:
         - LitCountryView 
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki032s01.png)
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki032s01.png)
 
 - On the third page of the dialog the developer should define Properties for filtering and sorting. For our view, “Is used by filter” and “Is used by sorting” must be checked for:
     - Iso3 
     - Iso2
     - CountryName
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki032s02.png)
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki032s02.png)
 
 
 - On the third page of the dialog the developer should define the Web Api methods to generate. For our view all methods is checked
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki032s03.png)
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki032s03.png)
 
     - Click “Next”
 
@@ -49,7 +49,7 @@
 
 - On the fifth page of the dialog the developer should click “Save” and close the dialog.
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0709.png)
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/img0709.png)
 
 - Note:
     - The Wizard’s repo file is updated only when you click “save” button
@@ -60,4 +60,4 @@
         - Dm02Context
         - Dm03Views    
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0710.png)
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/img0710.png)
