@@ -9,7 +9,7 @@ we can continue with any entity from the list: **Dialect, Publisher and Author**
 Let's continue with Dialect
 
 - Step #1:
-  - Run Visual Studio and Open “DmLit” solution
+  - Run Visual Studio and Open “AngularMatDemoSolution” (or "AngularNgbDemoSolution" or "AngularNgbAwesomeDemoSolution") solution
     - Right Click “Literature” of the **“Dm01Entity”**-project
     - Select **“Add/Class”** menu item
     - In the dialog enter the name for the class
