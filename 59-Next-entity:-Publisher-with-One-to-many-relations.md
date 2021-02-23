@@ -93,4 +93,4 @@ with `Publishers`-property added to the declaration of LitCountry class
 ### Note 2:
 - we are going to define entity with one-to-many relations
 
-**It's highly recommended not to use [ForeignKey] and [InverseProperty] attributes**. Use Fluent Api instead. CS2REACT wizards trust FluentApi more than [ForeignKey] and [InverseProperty] attributes.
+**It's highly recommended not to use [ForeignKey] and [InverseProperty] attributes**. Use Fluent Api instead. CS2ANGULAR wizards trust FluentApi more than [ForeignKey] and [InverseProperty] attributes.
