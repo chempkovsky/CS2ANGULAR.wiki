@@ -364,7 +364,7 @@ const routes: Routes = [
 ![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A21s04.png)
 
 ### Navigation aware components for Manuscript
-After accomplishing all the steps above for Manuscript let's take a look at the LitManuscriptViewRroutingComponent. It includes paths for Book Views as well.
+After accomplishing all the steps above for Manuscript let's take a look at the "app-routing.module.ts". It includes paths for Book Views as well.
 ```javascript
 const routes: Routes = [
   { path: 'authentication', loadChildren: () => import('./shared/modules/app-glbl-security.module').then(m => m.AppGlblSecurityModule) },  
@@ -375,12 +375,19 @@ const routes: Routes = [
 */
   { path: 'LitBookView', loadChildren: () => import('./components/lit-book-view/lit-book-view-rd-lazy.module').then(m => m.LitBookViewRdLazyModule), data: { filterMaxHeight: 2, maxHeight: 10, showFilter: true, title:  'List of LitBookView' }  },
 
+
+
   { path: 'LitManuscriptView/:depth/LitBookView/:p2x0/Manuscript/:p3x0/:mode',   loadChildren: () => import('./components/lit-book-view/lit-book-view-re-lazy.module').then(m => m.LitBookViewReLazyModule),  data: { showFilter: true, title: 'Modify(Delete) LitBookView' }  },
   { path: 'LitManuscriptView/:depth/LitBookView/:p2x0/Manuscript/:mode',   loadChildren: () => import('./components/lit-book-view/lit-book-view-re-lazy.module').then(m => m.LitBookViewReLazyModule),  data: { showFilter: true, title: 'Add LitBookView'  }  },
   { path: 'LitManuscriptView/:depth/LitBookView/:p2x0/Manuscript',   loadChildren: () => import('./components/lit-book-view/lit-book-view-rl-lazy.module').then(m => m.LitBookViewRlLazyModule),  data: { filterMaxHeight: 2, maxHeight: 10, showFilter: true, title:  'List of LitBookView' }  },
   { path: 'LitManuscriptView/:p2x0/:mode',   loadChildren: () => import('./components/lit-manuscript-view/lit-manuscript-view-re-lazy.module').then(m => m.LitManuscriptViewReLazyModule),  data: { showFilter: true, title: 'Modify(Delete) LitManuscriptView' }  },
   { path: 'LitManuscriptView/:mode',   loadChildren: () => import('./components/lit-manuscript-view/lit-manuscript-view-re-lazy.module').then(m => m.LitManuscriptViewReLazyModule),  data: { showFilter: true, title: 'Add LitManuscriptView'  }  },
   { path: 'LitManuscriptView',   loadChildren: () => import('./components/lit-manuscript-view/lit-manuscript-view-rl-lazy.module').then(m => m.LitManuscriptViewRlLazyModule),  data: { filterMaxHeight: 2, maxHeight: 10, showFilter: true, title:  'List of LitManuscriptView' }  },
+
+/*
+  { path: 'LitManuscriptView/:depth/LitBookView/:p2x0/Manuscript',   loadChildren: () => import('./components/lit-book-view/lit-book-view-rd-lazy.module').then(m => m.LitBookViewRdLazyModule),   data: { filterMaxHeight: 2, maxHeight: 10, showFilter: true, title:  'List of LitBookView' }  },
+  { path: 'LitManuscriptView',  loadChildren: () => import('./components/lit-manuscript-view/lit-manuscript-view-rd-lazy.module').then(m => m.LitManuscriptViewRdLazyModule),   data: { filterMaxHeight: 2, maxHeight: 10, showFilter: true, title:  'List of LitManuscriptView' }  },
+  */
 
 
   { path: 'home', component: AppGlblHomeComponent }, 
