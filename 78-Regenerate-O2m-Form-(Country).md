@@ -1,7 +1,7 @@
 ### Since the LitCountry-entity has been changed (new detail relationship added), the developer should regenerate O2m-Form.
 
 Repeat steps of "56 Generate O2m Form (Country)"-article 
-https://github.com/chempkovsky/CS2ANGULAR/wiki/56-Generate-O2m-Form-(Country)
+https://github.com/chempkovsky/CS2ANGULAR/wiki/56.1-Generate-O2m-Form-(Country)-(Material-UI)
 
 - The result is shown below
 
