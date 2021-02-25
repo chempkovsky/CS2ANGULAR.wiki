@@ -103,8 +103,97 @@ Let's create a pair of Feature-components for the Manuscript-View
 
 - On the sixth page 
   - Click "Save"-button
-  - After Save click "Cancel"-button
+  - After Save click "Next"-button
 
 ![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s11.png)
 
+- We are on the third page again
+  - Select "ManuscriptRFeature"
+  - Click "Next"-button
 
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s05.png)
+
+- On the fourth page 
+  - Select "30130-.ftr.routing.module.ts"
+  - Click "Next"-button
+
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s054.png)
+
+- On the fifth page 
+  - Select "FtrRoutingModuleForFeature.ts.t4" for Material UI for Material UI
+  - Select "FtrRoutingModuleForFeature.ts.t4" for NG BOOTSTRAP and Material design icons
+  - Select "FtrRoutingModuleForFeature.ts.t4" for NG BOOTSTRAP and Awesome icons
+  - Click "Next"-button
+
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s12.png)
+
+- On the sixth page 
+  - Click "Save"-button
+  - After Save click "Next"-button
+
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s13.png)
+
+- We are on the third page again
+  - Select "ManuscriptRFeature"
+  - Click "Next"-button
+
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s05.png)
+
+- On the fourth page 
+  - Select "30150-.ftr.module.ts"
+  - Click "Next"-button
+
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s055.png)
+
+- On the fifth page 
+  - Select "FtrModuleForFeature.ts.t4" for Material UI for Material UI
+  - Select "FtrModuleForFeature.ngb.ts.t4" for NG BOOTSTRAP and Material design icons
+  - Select "FtrModuleForFeature.ngb.ts.t4" for NG BOOTSTRAP and Awesome icons
+  - Click "Next"-button
+
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s14.png)
+
+- On the sixth page 
+  - Click "Save"-button
+  - After Save click "Cancel"-button
+
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s15.png)
+
+
+***Note: At the beginning last Generated file there is an instruction. Copy and paste the lines of code into "app-routing.module.ts"-file and "app.component.html"-file***
+````
+//
+// Hint: 
+// add the following line
+// { path: 'manuscriptrfeature', loadChildren: () => import('./features/lit-manuscript-view/manuscript-r-feature.ftr.module').then(m => m.ManuscriptRFeatureFtrModule) }, 
+//
+// to the array
+// const routes: Routes = [ ... ]
+//
+// of the "app-routing.module.ts"-file
+// 
+// In the app.component.html-file add the following line
+// <mat-nav-list>
+//  ...
+//    <a mat-list-item [routerLink]="['/manuscriptrfeature']" routerLinkActive="active">Title for ManuscriptRFeature </a> 
+//  ...
+// </mat-nav-list>
+//
+// 
+//
+````
+
+### Repeating all the steps above create next feature
+- name = "ManuscriptDFeature"
+- items for LitManuscriptView: 01600, 02020 and 01700
+
+- with Visual Studio 2019 run backend app Dm04WebApp.csproj
+- with Visual Studio Code Run frontend app 
+  - for AngularMatDemo (or AngularNgbDemo or AngularNgbAwesomeDemo) (run command: "ng serve -o")
+- The result is as below. Take a look at "Expand(Collapse)"-button:
+
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s16.png)
+
+and 
+
+![picture](https://github.com/chempkovsky/CS2ANGULAR/blob/master/img/imgwiki0A3s17.png)
