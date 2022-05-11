@@ -60,7 +60,7 @@ What does an **enterprise application** mean?
 
 #### With CS2ANGULAR, a developer can model and generate the pairs of tabular data forms with master-detail relationships where:
 - Selecting row in the master table fires event to apply filter in the detail-table
-- Function to Add(Update/Delete) to the details table is also avalable. User controls associated with the master-entity are disabled and filled with the correct data even for the “Add item” form.
+- Function to Add(Update/Delete) to the details table is also available. User controls associated with the master-entity are disabled and filled with the correct data even for the “Add item” form.
 
 #### With CS2ANGULAR, a developer can model and generate ANGULAR routing navigation chains of any length:
 - Navigation is carried out from the row of the master table. It fires event to apply filter in the detail-table.
